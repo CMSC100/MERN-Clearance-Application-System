@@ -9,11 +9,11 @@
     "jsonwebtoken": "^9.0.0",
     "mongoose": "^7.2.0"
   },
-  "scripts":{
-    "start": "nodemon index.js"
+  "scripts": {
+    "start": "node init && nodemon index.js"
   },
   "type": "module",
   "devDependencies": {
-    "nodemon": "^2.0.22"  
+    "nodemon": "^2.0.22"
   }
 }
