@@ -11,7 +11,7 @@
     "mongoose": "^7.2.0"
   },
   "scripts": {
-    "start": "nodemon index.js"
+    "start": "node init && nodemon index.js"
   },
   "type": "module",
   "devDependencies": {
